@@ -13,7 +13,7 @@ $shortcutRegistry    = Join-Path -Path $appBase -ChildPath 'shortcuts.txt'
 Install-ChocolateyZipPackage -packageName   $packageID `
                              -Url           $url `
                              -UnzipLocation $installlocation `
-                             -Checksum      'a48c9265f19a40d47e9a6cd76c96cddc8b14413b9e595ea452eb68d46434eb53' `
+                             -Checksum      '33086352d5fc6e07752614664e7a565b58a8f6e191d3252e6ee8d1cd7f21ca5f' `
                              -ChecksumType  'sha256'
 
 $targetBasename = 'Plus42Decimal'
