@@ -30,6 +30,9 @@
         contains significant enhancements compared to the original calculator,
         Free42 remains fully compatible with the HP-42S, both in its user
         interface and in its ability to run programs written for the HP-42S.
+        
+        Caution: Virus scanners report false positives from time to time.
+        For details see: https://groups.google.com/g/free42discuss/c/6C8xuFzEvs8/m/z4XCoyyYBgAJ
     </description>
     <releaseNotes>https://thomasokken.com/free42/history.html</releaseNotes>
     <dependencies>
